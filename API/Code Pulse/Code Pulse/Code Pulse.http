@@ -1,0 +1,6 @@
+@Code_Pulse_HostAddress = http://localhost:5023
+
+GET {{Code_Pulse_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
