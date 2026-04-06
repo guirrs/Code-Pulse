@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Code Pulse")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f47714814a2f3bc427c5b37d50a43732ac88628e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Code Pulse")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Code Pulse")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
