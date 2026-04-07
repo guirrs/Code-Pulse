@@ -161,4 +161,3 @@ C:\Users\46336142825\Desktop\CodePulse\API\Code Pulse\Code Pulse\bin\Debug\net10
 C:\Users\46336142825\Desktop\CodePulse\API\Code Pulse\Code Pulse\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\46336142825\Desktop\CodePulse\API\Code Pulse\Code Pulse\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Users\46336142825\Desktop\CodePulse\API\Code Pulse\Code Pulse\bin\Debug\net10.0\Scalar.AspNetCore.dll
-C:\Users\46336142825\Desktop\CodePulse\API\Code Pulse\Code Pulse\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
